@@ -46,6 +46,7 @@
         "--metrics",
         "--slots"
       ],
+      "capAdd": ["IPC_LOCK"],
       "deploy": {
         "resources": {
           "reservations": {
