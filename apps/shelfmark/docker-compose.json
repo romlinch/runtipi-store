@@ -14,7 +14,7 @@
         "ENABLE_LOGGING": "${ENABLE_LOGGING}",
         "LOG_LEVEL": "${LOG_LEVEL}",
         "FLASK_PORT": "8084",
-        "INGEST_DIR": "/books"
+        "INGEST_DIR": "/cwa-book-ingest"
       },
       "volumes": [
         {
@@ -28,6 +28,14 @@
         {
           "hostPath": "${ROOT_FOLDER_HOST}/media/data/books/spoken",
           "containerPath": "/audiobooks"
+        },
+        {
+          "hostPath": "${ROOT_FOLDER_HOST}/media/data/books/ingest",
+          "containerPath": "/cwa-book-ingest"
+        },
+        {
+          "hostPath": "${ROOT_FOLDER_HOST}/media/torrents",
+          "containerPath": "/media/torrents"
         }
       ]
     }

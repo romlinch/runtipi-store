@@ -25,6 +25,10 @@
         {
           "hostPath": "${APP_DATA_DIR}/plugins",
           "containerPath": "/config/.config/calibre/plugins"
+        },
+        {
+          "hostPath": "${ROOT_FOLDER_HOST}/media/data/books/ingest",
+          "containerPath": "/cwa-book-ingest"
         }
       ]
     }
