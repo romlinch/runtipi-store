@@ -20,10 +20,9 @@ piece to a machine with more headroom, over the LAN.
 
 ## Build
 
-CPU image (`ghcr.io/immich-app/immich-machine-learning:v3.0.2`, no `-cuda`
-suffix) — 4 workers, 300s worker timeout, 10 inter/intra-op threads. A CUDA
-build exists upstream if the host has a spare NVIDIA GPU; this app ships the
-CPU variant.
+CUDA image (`-cuda` tag), requires an NVIDIA GPU and the NVIDIA container
+toolkit on the host. 1 worker (each worker loads its own models into VRAM),
+300s worker timeout. Models are unloaded after 5 min idle, freeing the VRAM.
 
 ## Requirements
 
