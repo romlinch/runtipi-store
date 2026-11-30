@@ -10,7 +10,7 @@
     "development"
   ],
   "description": "llama-server in router mode: several models declared in a preset file, loaded on the first request and unloaded after --sleep-idle-seconds. Exposes an OpenAI-compatible API consumed by LiteLLM. Ships with presets for two abliterated (uncensored) Qwen models: qwen (Qwen3.6-35B-A3B, MoE with experts offloaded to RAM) and qwen-fast (Qwen3.5-4B, fully GPU-resident).",
-  "tipi_version": 19,
+  "tipi_version": 18,
   "version": "server-cuda",
   "source": "https://github.com/ggml-org/llama.cpp",
   "website": "https://github.com/ggml-org/llama.cpp",
