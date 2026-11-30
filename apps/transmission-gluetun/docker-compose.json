@@ -48,7 +48,7 @@
           "containerPath": "/config"
         },
         {
-          "hostPath": "/srv/data/torrents",
+          "hostPath": "${ROOT_FOLDER_HOST}/media/torrents",
           "containerPath": "/media/torrents"
         },
         {
