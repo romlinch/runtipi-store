@@ -31,7 +31,7 @@
     },
     {
       "name": "transmission",
-      "image": "lscr.io/linuxserver/transmission:4.1.4",
+      "image": "lscr.io/linuxserver/transmission:2021.11.18",
       "networkMode": "service:gluetun",
       "dependsOn": ["gluetun"],
       "environment": {
