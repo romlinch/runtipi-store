@@ -32,6 +32,7 @@ Les apps apparaissent ensuite dans le store, à côté des apps officielles.
 | `vector` | Envoie les logs des conteneurs Docker vers VictoriaLogs |
 | `veille` | Lecteur RSS qui regroupe les articles d'un même sujet |
 | `victoria-logs` | Base de logs avec recherche web, alimentée en syslog |
+| `victoria-metrics` | Base de métriques compatible Prometheus, avec scrape et interface web |
 | `wallos` | Suivi des abonnements |
 
 ## Structure d'une app

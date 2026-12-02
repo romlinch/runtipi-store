@@ -1,0 +1,11 @@
+# Cibles collectées par VictoriaMetrics (relu toutes les minutes, sans redémarrage).
+# Ce fichier n'est copié qu'à la première installation : l'éditer ensuite dans app-data/<store>/victoria-metrics/data/.
+global:
+  scrape_interval: 30s
+
+scrape_configs: []
+# Exemple :
+# scrape_configs:
+#   - job_name: routeur
+#     static_configs:
+#       - targets: ["192.168.1.1:9100"]

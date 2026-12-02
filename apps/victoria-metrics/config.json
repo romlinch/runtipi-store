@@ -1,0 +1,46 @@
+{
+  "name": "VictoriaMetrics",
+  "id": "victoria-metrics",
+  "available": true,
+  "short_desc": "Base de métriques compatible Prometheus, avec scrape et interface web",
+  "author": "VictoriaMetrics",
+  "port": 8428,
+  "categories": [
+    "utilities"
+  ],
+  "description": "Stockage de séries temporelles compatible Prometheus (PromQL/MetricsQL, API de requête et d'écriture). Collecte les cibles de data/scrape.yml ; interface web /vmui.",
+  "tipi_version": 1,
+  "version": "1.157.0",
+  "source": "https://github.com/VictoriaMetrics/VictoriaMetrics",
+  "exposable": true,
+  "supported_architectures": [
+    "arm64",
+    "amd64"
+  ],
+  "created_at": 1796242238000,
+  "updated_at": 1796242238000,
+  "dynamic_config": true,
+  "form_fields": [
+    {
+      "type": "random",
+      "label": "Mot de passe généré (utilisateur admin)",
+      "required": true,
+      "env_variable": "VM_PASSWORD"
+    },
+    {
+      "type": "password",
+      "label": "Mot de passe choisi (utilisateur admin)",
+      "hint": "Remplace le mot de passe généré. Vide = mot de passe généré (VM_PASSWORD dans app.env).",
+      "required": false,
+      "env_variable": "VM_ADMIN_PASSWORD"
+    },
+    {
+      "type": "text",
+      "label": "Durée de rétention",
+      "hint": "Suffixes d (jour), w (semaine), y (an) ; sans suffixe = mois",
+      "default": "1y",
+      "required": true,
+      "env_variable": "VM_RETENTION"
+    }
+  ]
+}

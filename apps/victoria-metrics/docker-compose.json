@@ -1,0 +1,30 @@
+{
+  "services": [
+    {
+      "name": "victoria-metrics",
+      "image": "victoriametrics/victoria-metrics:v1.157.0",
+      "isMain": true,
+      "internalPort": 8428,
+      "command": [
+        "-storageDataPath=/storage",
+        "-retentionPeriod=${VM_RETENTION}",
+        "-httpAuth.username=admin",
+        "-httpAuth.password=${VM_ADMIN_PASSWORD:-${VM_PASSWORD}}",
+        "-promscrape.config=/etc/vm/scrape.yml",
+        "-promscrape.configCheckInterval=1m",
+        "-selfScrapeInterval=60s"
+      ],
+      "volumes": [
+        {
+          "hostPath": "${APP_DATA_DIR}/data/storage",
+          "containerPath": "/storage"
+        },
+        {
+          "hostPath": "${APP_DATA_DIR}/data/scrape.yml",
+          "containerPath": "/etc/vm/scrape.yml",
+          "readOnly": true
+        }
+      ]
+    }
+  ]
+}
