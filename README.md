@@ -14,7 +14,6 @@ Les apps apparaissent ensuite dans le store, à côté des apps officielles.
 | `atelier-code` | Les enfants apprennent le JavaScript en codant leur propre jeu vidéo, guidés par un LLM |
 | `bichon` | Archiveur d'e-mails en Rust, avec interface web |
 | `calibre-web-automated` | Calibre-Web avec conversion, métadonnées et import automatiques |
-| `crawl4ai` | Crawler et scraper web pour LLM, API REST |
 | `crowdsec-web-ui` | Tableau de bord CrowdSec : alertes, décisions, métriques |
 | `degoog` | Métamoteur de recherche privé |
 | `frigate` | Enregistreur vidéo avec détection d'objets |
