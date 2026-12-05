@@ -2,7 +2,7 @@
 
 Lecteur RSS mono-utilisateur pensé pour suivre beaucoup de sources sans lire dix fois la même information.
 
-- **Texte complet** : chaque article est extrait par crawl4ai ; les articles derrière un paywall sont écartés.
+- **Texte complet** : chaque article est extrait de sa page ; les articles derrière un paywall sont écartés.
 - **Notation par Jev** (modèle de décision TypeSafe) : qualité, publicité déguisée, titre racoleur, domaine (informatique, tech, news, culture) et tags définis dans la configuration.
 - **Regroupement par sujet** : les articles qui traitent de la même actualité forment une seule carte, avec une synthèse en français de toutes les sources et un lien vers le meilleur article.
 - **Lecture** : cartes avec image, tri par jour puis par intérêt, lu au fil du défilement et synchronisé entre appareils, favoris conservés au-delà des 15 jours de rétention, « Tout marquer comme lu ».

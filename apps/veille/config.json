@@ -9,8 +9,8 @@
     "media",
     "ai"
   ],
-  "description": "Lecteur RSS pour une famille (plusieurs comptes, flux partagés, abonnements et tags par compte, réglés dans l'interface) : récupère les flux, extrait le texte complet (crawl4ai), note chaque article (qualité, publicité déguisée, domaine, tags) avec Jev, regroupe les articles qui traitent de la même actualité et affiche un résumé en français avec un seul lien, vers le meilleur article.",
-  "tipi_version": 1,
+  "description": "Lecteur RSS pour une famille (plusieurs comptes, flux partagés, abonnements et tags par compte, réglés dans l'interface) : récupère les flux, extrait le texte complet, note chaque article (qualité, publicité déguisée, domaine, tags) avec Jev, regroupe les articles qui traitent de la même actualité et affiche un résumé en français avec un seul lien, vers le meilleur article.",
+  "tipi_version": 2,
   "version": "0.1.0",
   "source": "https://github.com/romlinch/runtipi-store/tree/main/apps/veille",
   "exposable": true,
@@ -19,7 +19,7 @@
     "amd64"
   ],
   "created_at": 1792954762378,
-  "updated_at": 1792954762378,
+  "updated_at": 1796503528276,
   "dynamic_config": true,
   "form_fields": [
     {
@@ -35,13 +35,6 @@
       "hint": "Clé virtuelle limitée aux modèles de veille (Jev, embeddings, résumés).",
       "required": true,
       "env_variable": "VEILLE_LITELLM_KEY"
-    },
-    {
-      "type": "password",
-      "label": "Token crawl4ai",
-      "hint": "CRAWL4AI_API_TOKEN de l'app crawl4ai (l'URL est dans config.toml).",
-      "required": true,
-      "env_variable": "VEILLE_CRAWL4AI_TOKEN"
     }
   ]
 }

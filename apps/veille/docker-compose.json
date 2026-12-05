@@ -9,8 +9,7 @@
       "environment": {
         "VEILLE_DATA": "/data",
         "VEILLE_USER": "${VEILLE_USER}",
-        "LITELLM_KEY": "${VEILLE_LITELLM_KEY}",
-        "CRAWL4AI_TOKEN": "${VEILLE_CRAWL4AI_TOKEN}"
+        "LITELLM_KEY": "${VEILLE_LITELLM_KEY}"
       },
       "volumes": [
         {
