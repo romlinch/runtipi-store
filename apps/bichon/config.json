@@ -9,8 +9,8 @@
     "utilities"
   ],
   "description": "Bichon is a self-hosted email archiver built in Rust. It synchronizes emails from IMAP servers, indexes them for full-text search, and exposes a REST API — all with no external database dependencies.",
-  "tipi_version": 3,
-  "version": "2.1.1",
+  "tipi_version": 4,
+  "version": "2.4.8",
   "source": "https://github.com/rustmailer/bichon",
   "exposable": true,
   "supported_architectures": [
@@ -18,7 +18,7 @@
     "amd64"
   ],
   "created_at": 1746403200000,
-  "updated_at": 1791713382825,
+  "updated_at": 1796918721770,
   "dynamic_config": true,
   "form_fields": []
 }
