@@ -9,8 +9,8 @@
     "utilities"
   ],
   "description": "Stockage de séries temporelles compatible Prometheus (PromQL/MetricsQL, API de requête et d'écriture). Collecte les cibles de data/scrape.yml ; interface web /vmui.",
-  "tipi_version": 1,
-  "version": "1.157.0",
+  "tipi_version": 2,
+  "version": "v1.158.0",
   "source": "https://github.com/VictoriaMetrics/VictoriaMetrics",
   "exposable": true,
   "supported_architectures": [
@@ -18,7 +18,7 @@
     "amd64"
   ],
   "created_at": 1796242238000,
-  "updated_at": 1796242238000,
+  "updated_at": 1797091912747,
   "dynamic_config": true,
   "form_fields": [
     {
