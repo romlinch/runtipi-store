@@ -9,8 +9,8 @@
     "security"
   ],
   "description": "Pocket ID is a simple OpenID Connect provider that lets users sign in to self-hosted services with passkeys only. Pair it with a forward-auth proxy (e.g. Tinyauth) to protect apps without OIDC support.",
-  "tipi_version": 1,
-  "version": "2.19.3",
+  "tipi_version": 2,
+  "version": "v3.0.0",
   "source": "https://github.com/pocket-id/pocket-id",
   "website": "https://pocket-id.org",
   "exposable": true,
@@ -19,7 +19,7 @@
     "amd64"
   ],
   "created_at": 1794861876446,
-  "updated_at": 1794861876446,
+  "updated_at": 1797091931803,
   "dynamic_config": true,
   "min_tipi_version": "4.5.0",
   "form_fields": [
