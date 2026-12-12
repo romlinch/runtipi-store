@@ -9,8 +9,8 @@
     "media"
   ],
   "description": "Music Assistant connects your streaming services and local music library to a wide range of speakers (AirPlay, Chromecast, Sonos, DLNA, Squeezebox, Snapcast) and integrates with Home Assistant.",
-  "tipi_version": 4,
-  "version": "2.10.15",
+  "tipi_version": 5,
+  "version": "2.10.16",
   "source": "https://github.com/music-assistant/server",
   "exposable": true,
   "supported_architectures": [
@@ -18,7 +18,7 @@
     "amd64"
   ],
   "created_at": 1793044067629,
-  "updated_at": 1796254129347,
+  "updated_at": 1797091875885,
   "dynamic_config": true,
   "form_fields": []
 }
