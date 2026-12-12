@@ -1,0 +1,25 @@
+{
+  "name": "Musique",
+  "id": "musique",
+  "available": true,
+  "short_desc": "Playlists Spotify de la famille sur des lecteurs MP3, titres manquants demandés à Lidarr",
+  "author": "romlinch",
+  "port": 8132,
+  "categories": ["music", "media"],
+  "description": "Lit régulièrement les playlists des comptes Spotify associés, retrouve leurs titres dans la médiathèque, demande les albums manquants à Lidarr (via MusicBrainz) et copie les playlists choisies sur un lecteur MP3 branché en USB, depuis Chrome (conversion en MP3 à la volée).",
+  "tipi_version": 1,
+  "version": "0.1.0",
+  "source": "https://github.com/romlinch/runtipi-store/tree/main/apps/musique",
+  "exposable": true,
+  "supported_architectures": ["amd64", "arm64"],
+  "created_at": 1797069554429,
+  "updated_at": 1797069554429,
+  "dynamic_config": true,
+  "form_fields": [
+    { "type": "url", "label": "Adresse publique", "hint": "URL vue par les navigateurs, sans / final (l'URI de redirection Spotify en découle : <adresse>/api/spotify/callback).", "required": true, "env_variable": "MUSIQUE_URL" },
+    { "type": "text", "label": "Spotify Client ID", "required": true, "env_variable": "MUSIQUE_SPOTIFY_CLIENT_ID" },
+    { "type": "password", "label": "Spotify Client Secret", "required": true, "env_variable": "MUSIQUE_SPOTIFY_CLIENT_SECRET" },
+    { "type": "url", "label": "URL de Lidarr", "hint": "Par exemple http://192.168.1.10:8131", "required": true, "env_variable": "MUSIQUE_LIDARR_URL" },
+    { "type": "password", "label": "Clé API de Lidarr", "required": true, "env_variable": "MUSIQUE_LIDARR_KEY" }
+  ]
+}

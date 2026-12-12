@@ -1,0 +1,24 @@
+{
+  "services": [
+    {
+      "name": "musique",
+      "image": "debian:trixie-20261005-slim",
+      "isMain": true,
+      "internalPort": "8080",
+      "command": ["/data/bin/musique"],
+      "environment": {
+        "MUSIQUE_DATA": "/data",
+        "MUSIQUE_MUSIC": "/music",
+        "MUSIQUE_URL": "${MUSIQUE_URL}",
+        "SPOTIFY_CLIENT_ID": "${MUSIQUE_SPOTIFY_CLIENT_ID}",
+        "SPOTIFY_CLIENT_SECRET": "${MUSIQUE_SPOTIFY_CLIENT_SECRET}",
+        "LIDARR_URL": "${MUSIQUE_LIDARR_URL}",
+        "LIDARR_KEY": "${MUSIQUE_LIDARR_KEY}"
+      },
+      "volumes": [
+        { "hostPath": "${APP_DATA_DIR}/data", "containerPath": "/data" },
+        { "hostPath": "${ROOT_FOLDER_HOST}/media/data/music", "containerPath": "/music", "readOnly": true }
+      ]
+    }
+  ]
+}
