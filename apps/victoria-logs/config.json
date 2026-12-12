@@ -9,8 +9,8 @@
     "utilities"
   ],
   "description": "Stockage et recherche de logs (LogsQL) avec interface web intégrée. Reçoit du syslog en TCP sur 127.0.0.1:5141, relayé par le rsyslog de l'hôte.",
-  "tipi_version": 3,
-  "version": "1.53.0",
+  "tipi_version": 4,
+  "version": "v1.56.0",
   "source": "https://github.com/VictoriaMetrics/VictoriaLogs",
   "exposable": true,
   "supported_architectures": [
@@ -18,7 +18,7 @@
     "amd64"
   ],
   "created_at": 1791129998000,
-  "updated_at": 1791131434000,
+  "updated_at": 1797091907056,
   "dynamic_config": true,
   "form_fields": [
     {
