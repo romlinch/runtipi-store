@@ -20,14 +20,7 @@
           "hostPath": "${APP_DATA_DIR}/cache",
           "containerPath": "/app/cache"
         }
-      ],
-      "healthCheck": {
-        "test": "/app/pocket-id healthcheck",
-        "interval": "90s",
-        "timeout": "5s",
-        "retries": 2,
-        "startPeriod": "10s"
-      }
+      ]
     }
   ]
 }
