@@ -1,0 +1,26 @@
+{
+  "services": [
+    {
+      "name": "gitea",
+      "image": "gitea/gitea:28.3.0",
+      "isMain": true,
+      "internalPort": 3000,
+      "environment": {
+        "USER_UID": "1000",
+        "USER_GID": "1000"
+      },
+      "addPorts": [
+        {
+          "containerPort": 22,
+          "hostPort": 2222
+        }
+      ],
+      "volumes": [
+        {
+          "hostPath": "${APP_DATA_DIR}/data",
+          "containerPath": "/data"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Gitea",
+  "id": "gitea",
+  "available": true,
+  "short_desc": "Forge git légère, base SQLite",
+  "author": "Gitea",
+  "port": 8418,
+  "categories": [
+    "development"
+  ],
+  "description": "Gitea avec SQLite (l'app officielle impose Postgres). Configuration dans data/gitea/conf/app.ini, SSH sur le port 2222.",
+  "tipi_version": 1,
+  "version": "28.3.0",
+  "source": "https://github.com/go-gitea/gitea",
+  "website": "https://about.gitea.com",
+  "exposable": true,
+  "supported_architectures": [
+    "arm64",
+    "amd64"
+  ],
+  "created_at": 1797279415228,
+  "updated_at": 1797279415228,
+  "dynamic_config": true,
+  "min_tipi_version": "4.5.0",
+  "form_fields": []
+}
