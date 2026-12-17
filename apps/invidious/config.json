@@ -6,7 +6,7 @@
   "port": 8105,
   "id": "invidious",
   "version": "master",
-  "tipi_version": 1,
+  "tipi_version": 2,
   "categories": [
     "media",
     "social"
