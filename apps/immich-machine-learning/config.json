@@ -10,8 +10,8 @@
     "ai"
   ],
   "description": "Runs Immich's machine-learning service on its own, so a separate Immich instance (e.g. on a NAS) can offload face recognition and CLIP smart search to a beefier host instead of running that workload on the NAS itself. Point the NAS's Immich Administration > Settings > Machine Learning > URL at `http://<this-host>:3003`. CUDA build (NVIDIA GPU required): 1 worker, 300s worker timeout.",
-  "tipi_version": 5,
-  "version": "v3.4.2",
+  "tipi_version": 6,
+  "version": "v3.4.3",
   "source": "https://github.com/immich-app/immich",
   "exposable": false,
   "no_gui": true,
@@ -20,7 +20,7 @@
     "arm64"
   ],
   "created_at": 1788879613000,
-  "updated_at": 1796029234764,
+  "updated_at": 1797578827242,
   "dynamic_config": true,
   "form_fields": []
 }
