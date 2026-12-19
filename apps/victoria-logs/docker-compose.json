@@ -2,7 +2,7 @@
   "services": [
     {
       "name": "victoria-logs",
-      "image": "victoriametrics/victoria-logs:v1.53.0",
+      "image": "victoriametrics/victoria-logs:v1.56.0",
       "isMain": true,
       "internalPort": 9428,
       "command": [
