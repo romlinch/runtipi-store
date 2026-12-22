@@ -2,7 +2,7 @@
   "services": [
     {
       "name": "immich-machine-learning",
-      "image": "ghcr.io/immich-app/immich-machine-learning:v3.4.3-cuda",
+      "image": "ghcr.io/immich-app/immich-machine-learning:v4.0.1-cuda",
       "isMain": true,
       "internalPort": "3003",
       "environment": {
