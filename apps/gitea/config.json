@@ -9,8 +9,8 @@
     "development"
   ],
   "description": "Gitea avec SQLite (l'app officielle impose Postgres). Configuration dans data/gitea/conf/app.ini, SSH sur le port 2222.",
-  "tipi_version": 1,
-  "version": "28.3.0",
+  "tipi_version": 2,
+  "version": "28.5.0",
   "source": "https://github.com/go-gitea/gitea",
   "website": "https://about.gitea.com",
   "exposable": true,
@@ -19,7 +19,7 @@
     "amd64"
   ],
   "created_at": 1797279415228,
-  "updated_at": 1797279415228,
+  "updated_at": 1798099181624,
   "dynamic_config": true,
   "min_tipi_version": "4.5.0",
   "form_fields": []
