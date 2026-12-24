@@ -2,7 +2,7 @@
   "services": [
     {
       "name": "gitea",
-      "image": "gitea/gitea:28.3.0",
+      "image": "gitea/gitea:28.5.0",
       "isMain": true,
       "internalPort": 3000,
       "environment": {
