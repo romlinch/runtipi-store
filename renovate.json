@@ -28,7 +28,7 @@
         "/^apps/pi-pocket/docker-compose\\.json$/"
       ],
       "matchStrings": [
-        "\"PI_POCKET_TAG\": \"(?<currentValue>v.*?)\""
+        "\"PI_POCKET_TAG\": \"v(?<currentValue>.*?)\""
       ],
       "depNameTemplate": "TannerMidd/pi-pocket",
       "datasourceTemplate": "github-releases",
