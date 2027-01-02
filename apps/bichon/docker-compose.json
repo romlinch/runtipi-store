@@ -2,7 +2,7 @@
   "services": [
     {
       "name": "bichon",
-      "image": "rustmailer/bichon:2.5.0",
+      "image": "rustmailer/bichon:2.5.1",
       "isMain": true,
       "internalPort": "15630",
       "user": "1000",
